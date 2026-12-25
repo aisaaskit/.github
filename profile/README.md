@@ -43,7 +43,7 @@ Evaluate our free, MIT-licensed single-dependency starter with Web Crypto **Stri
 
 ---
 
-## Packages (`v0.3.30+` on npm)
+## Packages (`v0.3.33` on npm · [github.com/aisaaskit/kit](https://github.com/aisaaskit/kit))
 
 | Package | Role |
 | --- | --- |
@@ -60,6 +60,7 @@ Evaluate our free, MIT-licensed single-dependency starter with Web Crypto **Stri
 
 ## Links
 
+- **Open-Source SDK & CLI Monorepo (MIT)**: [https://github.com/aisaaskit/kit](https://github.com/aisaaskit/kit)
 - **Website**: [https://aisaaskit.app](https://aisaaskit.app)
 - **Free Live GEO & SEO Audit**: [https://aisaaskit.app/audit](https://aisaaskit.app/audit)
 - **Pricing & Cloud Plans**: [https://aisaaskit.app/pricing](https://aisaaskit.app/pricing)
