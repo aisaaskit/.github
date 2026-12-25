@@ -1,2 +1,3 @@
 # .github
-AISaaS Kit organization profile and community defaults
+
+Organization profile ([`profile/README.md`](./profile/README.md)) and community defaults for **[AISaaS Kit (`@aisaaskit`)](https://aisaaskit.app)**.
