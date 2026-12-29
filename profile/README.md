@@ -18,7 +18,7 @@ AISaaS Kit is an agent-native TypeScript SDK, progressive-schema CLI, and closed
 Audit any live URL against 2026 Generative Engine Optimization (GEO) and Edge SSR rules right from your terminal — or run it in the browser at **[aisaaskit.app/audit](https://aisaaskit.app/audit)**:
 
 ```bash
-npx aisaaskit qa seo https://your-app.com
+npx aisaaskit project qa seo --url https://your-app.com
 ```
 
 ### 2. Scaffold a Full Edge AI SaaS App
@@ -43,18 +43,19 @@ Evaluate our free, MIT-licensed single-dependency starter with Web Crypto **Stri
 
 ---
 
-## Packages (`v0.3.33` on npm · [github.com/aisaaskit/kit](https://github.com/aisaaskit/kit))
+## Packages (`v0.7.9` on npm · [github.com/aisaaskit/kit](https://github.com/aisaaskit/kit))
 
 | Package | Role |
 | --- | --- |
-| [`aisaaskit`](https://www.npmjs.com/package/aisaaskit) / [`@aisaaskit/cli`](https://www.npmjs.com/package/@aisaaskit/cli) | Progressive-schema CLI (`project`, `db`, `env`, `deploy`, `qa`, `ops`, `growth`, `discover`, `skill`, `mcp`, `console`) + `npm create aisaaskit@latest` scaffolder |
-| [`@aisaaskit/core`](https://www.npmjs.com/package/@aisaaskit/core) | Shared TypeScript contracts, AppGraph schema, deterministic exit codes (`0..9`), and dual-line SDK version governance |
-| [`@aisaaskit/kit`](https://www.npmjs.com/package/@aisaaskit/kit) | Modular Cloudflare Workers SDK including `/commerce` (Stripe & Paddle), `/credits` (hybrid subscription + credit FinOps ledger), `/email` (transactional & lifecycle drips), `/agent` (tool loops & evals), `/mcp-server`, `/seo` (2026 SSR head, JSON-LD & `/llms.txt`), `/auth`, `/entitlements`, `/analytics`, and `/flags` |
-| [`@aisaaskit/extractors`](https://www.npmjs.com/package/@aisaaskit/extractors) | Structured web, document, and media extraction primitives for AI workflows |
-| [`@aisaaskit/sandbox-runner`](https://www.npmjs.com/package/@aisaaskit/sandbox-runner) | Isolated execution & verification runner for untrusted code, builds, and deterministic QA gates |
-| [`@aisaaskit/plugin-patrol`](https://www.npmjs.com/package/@aisaaskit/plugin-patrol) | 24/7 autonomous site patrol, loop telemetry monitoring, and regression triage plugin |
-| [`@aisaaskit/plugin-ml`](https://www.npmjs.com/package/@aisaaskit/plugin-ml) | PII-redacted dataset curation, TS/Python parity checks, and canary 4-tier model routing plugin |
-| [`@aisaaskit/plugin-game`](https://www.npmjs.com/package/@aisaaskit/plugin-game) | HTML5 web portal & mini-game asset budget, ad-hygiene, and release qualification plugin |
+| [`aisaaskit`](https://www.npmjs.com/package/aisaaskit) / [`@aisaaskit/cli`](https://www.npmjs.com/package/@aisaaskit/cli) / [`create-aisaaskit`](https://www.npmjs.com/package/create-aisaaskit) | Progressive-schema CLI (`project`, `discover`, `growth`, `ops`, `console`, `skill`, `game`, `ml`, `mcp`, `doctor`) + `npm create aisaaskit@latest` scaffolder + 14 `aisaaskit-*` coding-agent skills |
+| [`@aisaaskit/core`](https://www.npmjs.com/package/@aisaaskit/core) | Zero-platform TypeScript contracts, `defineAction`, `defineConfig`, and deterministic AppGraph impact & destructive-change gates |
+| [`@aisaaskit/contracts`](https://www.npmjs.com/package/@aisaaskit/contracts) | CLI envelope & exit codes (`0..9`), LoopLog telemetry schemas, `A1..A4` autonomy state machines, and dual-line SDK version governance |
+| [`@aisaaskit/kit`](https://www.npmjs.com/package/@aisaaskit/kit) | Edge SaaS runtime for Cloudflare Workers, D1 & R2: `/commerce` (Stripe, Paddle, Polar.sh & Creem), `/credits` (atomic D1 hybrid subscription + top-up ledger), `/email` (RFC 8058 lifecycle drips), `/seo` (2026 SSR head, JSON-LD & `/llms.txt`), `/auth`, `/oauth-intent`, `/share-artifact`, `/tracking`, `/ssrf`, and `/ai` |
+| [`@aisaaskit/agent`](https://www.npmjs.com/package/@aisaaskit/agent) | Agent Protocol v2 runtime with human-in-the-loop approvals, WorkspaceFS, sandbox adapters, and Streamable HTTP `/mcp` server with HTTP 402 / credit metering |
+| [`@aisaaskit/extractors`](https://www.npmjs.com/package/@aisaaskit/extractors) | Edge-safe video/transcript/comment, web, DNS-over-HTTPS, 15-rule GEO audit, and PDF integer-cent extraction engines |
+| [`@aisaaskit/game-sdk`](https://www.npmjs.com/package/@aisaaskit/game-sdk) | HTML5 web portal & mini-game bridge (Poki, CrazyGames, Playgama, WeChat, Douyin, XHS), rewarded ads, and daily challenge cards |
+| [`@aisaaskit/sandbox-runner`](https://www.npmjs.com/package/@aisaaskit/sandbox-runner) | Zero-dependency HTTP/SSE execution runner with Linux `bwrap` namespace sandboxing for untrusted tool execution |
+| [`@aisaaskit/plugin-patrol`](https://www.npmjs.com/package/@aisaaskit/plugin-patrol) | Autonomous L1–L4 site QA, SDK repair, growth experiment, and meta-evolution patrol orchestrator |
 
 ---
 
