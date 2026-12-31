@@ -61,7 +61,7 @@ Evaluate our free, MIT-licensed single-dependency Cloudflare Workers starter wit
 
 | Package | Role |
 | --- | --- |
-| [`aisaaskit`](https://www.npmjs.com/package/aisaaskit) / [`@aisaaskit/cli`](https://www.npmjs.com/package/@aisaaskit/cli) / [`create-aisaaskit`](https://www.npmjs.com/package/create-aisaaskit) | Progressive-schema CLI (`project`, `discover`, `growth`, `ops`, `console`, `skill`, `game`, `ml`, `mcp`, `doctor`) + `npm create aisaaskit@latest` scaffolder + 14 `aisaaskit-*` coding-agent skills |
+| [`aisaaskit`](https://www.npmjs.com/package/aisaaskit) / [`@aisaaskit/cli`](https://www.npmjs.com/package/@aisaaskit/cli) / [`create-aisaaskit`](https://www.npmjs.com/package/create-aisaaskit) | Progressive-schema CLI (`project`, `discover`, `growth`, `ops`, `console`, `skill`, `game`, `ml`, `doctor`) + `npm create aisaaskit@latest` scaffolder + 14 `aisaaskit-*` coding-agent skills |
 | [`@aisaaskit/core`](https://www.npmjs.com/package/@aisaaskit/core) | Zero-platform TypeScript contracts, `defineAction`, `defineConfig`, and deterministic AppGraph impact & destructive-change gates |
 | [`@aisaaskit/contracts`](https://www.npmjs.com/package/@aisaaskit/contracts) | CLI envelope & exit codes (`0..9`), LoopLog telemetry schemas, `A1..A4` autonomy state machines, and dual-line SDK version governance |
 | [`@aisaaskit/kit`](https://www.npmjs.com/package/@aisaaskit/kit) | `$5/mo` Cloudflare Workers, D1 & R2 default runtime: `/commerce` (Stripe, Paddle, Polar.sh & Creem), `/credits` (atomic D1 hybrid subscription + top-up ledger), `/email` (RFC 8058 lifecycle drips), `/seo` (2026 SSR head, JSON-LD & `/llms.txt`), `/auth`, `/oauth-intent`, `/share-artifact`, `/tracking`, `/ssrf`, and `/ai` |
