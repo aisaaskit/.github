@@ -43,7 +43,7 @@ Evaluate our free, MIT-licensed single-dependency starter with Web Crypto **Stri
 
 ---
 
-## Packages (`v0.7.9` on npm · [github.com/aisaaskit/kit](https://github.com/aisaaskit/kit))
+## Packages (`v0.7.11` on npm · [github.com/aisaaskit/kit](https://github.com/aisaaskit/kit) · [Full Package Catalog](https://aisaaskit.app/packages))
 
 | Package | Role |
 | --- | --- |
@@ -62,8 +62,9 @@ Evaluate our free, MIT-licensed single-dependency starter with Web Crypto **Stri
 ## Links
 
 - **Open-Source SDK & CLI Monorepo (MIT)**: [https://github.com/aisaaskit/kit](https://github.com/aisaaskit/kit)
-- **Website**: [https://aisaaskit.app](https://aisaaskit.app)
-- **Free Live GEO & SEO Audit**: [https://aisaaskit.app/audit](https://aisaaskit.app/audit)
+- **Website & Quickstart Docs**: [https://aisaaskit.app](https://aisaaskit.app) · [Quickstart](https://aisaaskit.app/docs) · [CLI Reference](https://aisaaskit.app/docs/cli)
+- **SDK & Agent Docs**: [Kit Runtime SDK](https://aisaaskit.app/docs/kit) · [Agents & Sandbox](https://aisaaskit.app/docs/agent) · [14 Agent Workflows](https://aisaaskit.app/docs/workflows) · [Evals & Playwright QA](https://aisaaskit.app/docs/evals) · [AI Unit Economics & GEO](https://aisaaskit.app/docs/growth)
+- **Interactive Tools & Showcase**: [Free 10s Live GEO & SEO Audit](https://aisaaskit.app/audit) · [AI SaaS Playground](https://aisaaskit.app/playground) · [11 npm Packages](https://aisaaskit.app/packages) · [Apps Built with AISaaS Kit](https://aisaaskit.app/apps)
 - **Pricing & Cloud Plans**: [https://aisaaskit.app/pricing](https://aisaaskit.app/pricing)
 - **Cloud Console**: [https://console.aisaaskit.app](https://console.aisaaskit.app)
 - **npm**: [https://www.npmjs.com/package/aisaaskit](https://www.npmjs.com/package/aisaaskit)
